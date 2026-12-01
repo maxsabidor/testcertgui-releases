@@ -3,14 +3,16 @@
 Портативное приложение для выпуска тестовых сертификатов КриптоПро.
 В этом публичном репозитории размещаются только дистрибутивы и инструкции.
 
+Первый публичный релиз — **1.0.0**.
+
 **[Скачать последнюю версию](https://github.com/maxsabidor/testcertgui-releases/releases/latest)**
 
-| Платформа | Архив версии 1.7.2 |
+| Платформа | Архив версии 1.0.0 |
 |---|---|
-| Windows x86_64 | [ZIP](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.7.2/testcertgui-1.7.2-windows-x86_64.zip) |
-| Linux x86_64 | [tar.gz](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.7.2/testcertgui-1.7.2-linux-x86_64.tar.gz) |
-| macOS Intel | [tar.gz](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.7.2/testcertgui-1.7.2-macos-x86_64.tar.gz) |
-| macOS Apple Silicon | [tar.gz](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.7.2/testcertgui-1.7.2-macos-arm64.tar.gz) |
+| Windows x86_64 | [ZIP](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.0.0/testcertgui-1.0.0-windows-x86_64.zip) |
+| Linux x86_64 | [tar.gz](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.0.0/testcertgui-1.0.0-linux-x86_64.tar.gz) |
+| macOS Intel | [tar.gz](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.0.0/testcertgui-1.0.0-macos-x86_64.tar.gz) |
+| macOS Apple Silicon | [tar.gz](https://github.com/maxsabidor/testcertgui-releases/releases/download/v1.0.0/testcertgui-1.0.0-macos-arm64.tar.gz) |
 
 ## Запуск
 
